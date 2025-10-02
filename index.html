@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moja Biblioteka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Moja Biblioteka</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Dodaj knjigu</h2>
+      <form id="bookForm">
+        <label for="title">Naslov:</label>
+        <input type="text" id="title" name="title" required>
+
+        <label for="author">Autor:</label>
+        <input type="text" id="author" name="author" required>
+
+        <button type="submit">Dodaj</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Lista knjiga</h2>
+      <ul id="bookList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Moja Biblioteka</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
